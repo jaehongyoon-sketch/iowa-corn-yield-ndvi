@@ -41,8 +41,6 @@ See the [2022–2024 cutoff chart](outputs/forecast_cutoff_mae.png), [signed-err
 
 ## Reproduce the results
 
-The inputs are included, so the Python analysis can run without signing in to Earth Engine. From the project folder, use Python 3.9 or newer.
-
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
@@ -63,10 +61,6 @@ python plot_forecast_cutoffs.py
 - [`data/`](data/) contains the model inputs. [`outputs/`](outputs/) contains the generated tables and figures.
 
 To regenerate features, paste the applicable JavaScript file into the [Earth Engine Code Editor](https://code.earthengine.google.com/), start its export in **Tasks**, and place the resulting CSV in `data/`.
-
-## Scope and limitations
-
-The evaluation covers published yields for Iowa counties in four test years. Missing yield records reduce the evaluated county count. The cutoff experiments use observations dated through each cutoff. Original publication timestamps and first-release versions were not verified, so these figures describe retrospective forecast performance. The 2025 result is one held-out year, and the size of the improvement can vary by year and region.
 
 ## Data sources
 
